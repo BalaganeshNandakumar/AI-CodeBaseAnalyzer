@@ -1,7 +1,12 @@
 {
   "permissions": {
     "allow": [
-      "Bash(docker-compose up:*)"
+      "Bash(docker-compose up:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(python main.py)",
+      "Bash(pip install:*)",
+      "Bash(curl:*)"
     ]
   }
 }

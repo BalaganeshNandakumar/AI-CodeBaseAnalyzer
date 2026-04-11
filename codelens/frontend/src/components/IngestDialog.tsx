@@ -67,7 +67,7 @@ export function IngestDialog({ onClose, onIngestComplete }: IngestDialogProps) {
   return (
     <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50" onClick={onClose}>
       <div
-        className="w-full max-w-md bg-background border border-border rounded-lg shadow-xl"
+        className="w-full max-w-md bg-background border border-border rounded-lg shadow-xl text-foreground"
         onClick={e => e.stopPropagation()}
       >
         {/* Header */}
